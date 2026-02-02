@@ -1,0 +1,66 @@
+.dotMenu {
+    display: block;
+    opacity:1;
+}
+.tg-menu {
+    position: absolute;
+    top: 4rem;
+    display:none;
+    right: 4rem;
+  width: 360px;
+  background: linear-gradient(180deg, #1e1e1e, #181818);
+  border-radius: 16px;
+  padding: 12px;
+  color: #eaeaea;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  box-shadow: 0 20px 40px rgba(0,0,0,.7);
+}
+
+.tg-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.tg-btn {
+  flex: 1;
+  border: none;
+  border-radius: 999px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+
+.tg-btn.call,
+.tg-btn.video {
+  background: #2ecc71;
+  color: #0b2a16;
+}
+
+.tg-item {
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 15px;
+  color: #bdbdbd;
+  cursor: pointer;
+}
+
+.tg-item:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+.tg-item.active {
+  background: rgba(255,255,255,0.08);
+  color: #ffffff;
+}
+.tg-show {
+    display: block;
+}
